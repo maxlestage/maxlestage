@@ -34,10 +34,13 @@ struct Maxime {
 ```
 
 > 🧠 **Ex-ingénieur R&D chez Orange** — j'ai construit le futur de la tech, maintenant je reconstruis le mien.
+> *Ex-R&D Engineer at Orange — I built the future of tech, now I'm rebuilding my own.*
 >
 > 🦾 Suite à une tumeur, mon côté droit a posé sa dem' sans préavis. Résultat : hémiplégique, mais j'inverse la tendance si vite que les médecins n'en croient pas leurs scanners. 📈
+> *Following a tumor, my right side quit without notice. Result: hemiplegic, but I'm turning the tide so fast that doctors can't believe their scans.*
 >
 > 💪 La semaine : kiné intensive + « reboot » personnel à coups de code, pour rééduquer le corps autant que l'esprit. Le week-end, je rentre garder le lien avec le réel. **Et je ne lâche rien.**
+> *Weekdays: intensive physiotherapy + personal 'reboot' through code, to retrain the body as much as the mind. Weekends, I stay connected with reality. **And I never give up.***
 
 ---
 
@@ -147,15 +150,47 @@ struct Maxime {
 
 ## 💼 Parcours / Experience
 
-| | Rôle | Stack |
+| | Rôle / Role | Stack |
 |---|---|---|
-| **Orange S.A** · 2022–2025 | Ingénieur logiciel | Express.js · Prisma.js · Vue.js |
-| **Georges SAS** · 2022 | Développeur web | PHP · Symfony · React.js |
-| **SportPXL** · 2020–2021 | Développeur web | Ruby on Rails · Heroku |
-| **Arobiz** · 2020 | Intégrateur web | PHP · Bootstrap |
+| **Orange S.A** · 2022–2025 | Ingénieur logiciel / Software Engineer | Express.js · Prisma.js · Vue.js |
+| **Georges SAS** · 2022 | Développeur web / Web Developer | PHP · Symfony · React.js |
+| **SportPXL** · 2020–2021 | Développeur web / Web Developer | Ruby on Rails · Heroku |
+| **Arobiz** · 2020 | Intégrateur web / Web Integrator | PHP · Bootstrap |
 
-🎓 **Mastère 1 — Expert en développement web** · Ynov Bordeaux
-🎓 **FullStackOpen** · Université d'Helsinki · 📜 **Développeur web (RNCP)** · OpenClassrooms
+🎓 **Mastère 1 — Expert en développement web** / *Master's degree — Web Development Expert* · Ynov Bordeaux
+🎓 **FullStackOpen** · Université d'Helsinki / *University of Helsinki* · 📜 **Développeur web (RNCP)** / *Web Developer (certified)* · OpenClassrooms
+
+---
+
+## 🚀 Projets en vedette / Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/maxlestage/HOSTRIX"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=maxlestage&repo=HOSTRIX&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/maxlestage/FERRO"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=maxlestage&repo=FERRO&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/maxlestage/VYRON"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=maxlestage&repo=VYRON&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/maxlestage/RUNIX"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=maxlestage&repo=RUNIX&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/maxlestage/RYFLOW"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=maxlestage&repo=RYFLOW&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/maxlestage/ARTEON-Instagram-Tool"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=maxlestage&repo=ARTEON-Instagram-Tool&theme=tokyonight&hide_border=true" /></a>
+
+</div>
+
+| | Dépôts / Repositories |
+|---|---|
+| 🦀 **Rust** | [HOSTRIX](https://github.com/maxlestage/HOSTRIX) · [FERRO](https://github.com/maxlestage/FERRO) · [VYRON](https://github.com/maxlestage/VYRON) · [RUNIX](https://github.com/maxlestage/RUNIX) · [RYVEX](https://github.com/maxlestage/RYVEX) · [RYFLOW](https://github.com/maxlestage/RYFLOW) · [Rythme](https://github.com/maxlestage/Rythme) · [Facile](https://github.com/maxlestage/Facile) · [Docs](https://github.com/maxlestage/Docs) |
+| 🟨 **JavaScript** | [ARTEON-Instagram-Tool](https://github.com/maxlestage/ARTEON-Instagram-Tool) |
+
+➡️ [**Tous les dépôts / All repositories**](https://github.com/maxlestage?tab=repositories)
+
+---
+
+## 🌱 En ce moment / Right Now
+
+- 🔭 **Projets / Projects** — écosystème **RY\*** en Rust 🦀 : rapide, sûr, minimal. *fast, safe, minimal.*
+- 🌱 **J'apprends / Learning** — Rust avancé (async, WebAssembly) & architecture logicielle. *advanced Rust & software architecture.*
+- 💪 **Le projet le plus ambitieux / The most ambitious project** — reconquérir mon côté droit, un commit à la fois. *rebuilding my right side, one commit at a time.*
+- 👯 **Collaboration** — ouvert aux projets Rust, Node.js & React open source. *open to Rust, Node.js & React open-source projects.*
+- 💬 **Pose-moi une question / Ask me about** — Rust, Node.js, React, Vue.js, PostgreSQL, Ruby on Rails, PHP.
 
 ---
 
@@ -168,6 +203,8 @@ struct Maxime {
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=maxlestage&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 [![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=maxlestage&theme=tokyo-night&hide_border=true)](https://github.com/maxlestage)
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=maxlestage&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7)
 
 </div>
 
@@ -183,17 +220,49 @@ struct Maxime {
 
 ---
 
+## ⚡ En bref / Quick Facts
+
+- 📍 Bordeaux, France 🇫🇷 — ouvert au remote / *open to remote work*
+- 🦀 Rust d'abord, full-stack toujours / *Rust first, full-stack always*
+- 🐧 Arch Linux pour coder, macOS pour le reste / *Arch Linux to code, macOS for everything else*
+- 🛹 Skateboard & 📷 photographie pour vider la tête / *skateboard & photography to clear the head*
+- 🔁 Survivor d'une hémiplégie — je reconstruis, plus fort / *hemiplegia survivor — rebuilding, stronger*
+
+---
+
+## 🎯 Objectifs / Goals
+
+- 🦀 Publier des crates Rust utiles / *ship useful Rust crates*
+- 🌱 Contribuer à l'open source / *contribute to open source*
+- 💼 Opportunités — Bordeaux & remote / *opportunities — Bordeaux & remote*
+
+---
+
+## 📫 Me contacter / Get in Touch
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxlestage@icloud.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/max-lestage)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maxlestage)
+[![CV](https://img.shields.io/badge/CV-1a1815?style=for-the-badge&logo=readdotcv&logoColor=white)](https://cv-lestage-34d2c9ae1cb0.herokuapp.com/)
+
+</div>
+
+---
+
 <div align="center">
 
 ### 💬 Langues · Languages
 🇫🇷 Français (natif) &nbsp;·&nbsp; 🇬🇧 English (technical)
 
-### 🎯 En dehors du code
-🛹 Skateboard &nbsp;·&nbsp; 📷 Photographie
+### 🎯 En dehors du code / Beyond code
+🛹 Skateboard &nbsp;·&nbsp; 📷 Photographie / Photography
 
 ---
 
 *« Face à un problème, je prends le recul nécessaire pour proposer la bonne solution. »*
+*« Faced with a problem, I take the necessary step back to propose the right solution. »*
 
 ⭐ *From [maxlestage](https://github.com/maxlestage)*
 
